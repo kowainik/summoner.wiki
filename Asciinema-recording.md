@@ -10,7 +10,7 @@ Plan for demo session:
 
 ```shell
 # Let's scaffold a demo project from the scratch
-summon new demo-project --no-upload with --benchmark without --test
+summon new demo-project --no-upload with --test without --benchmark
 ... interactive process ...
   Name: demo-project
   Cabal: <Enter>
@@ -28,26 +28,12 @@ summon new demo-project --no-upload with --benchmark without --test
   Custom prelude: <Enter> (relude, Relude)
   GHC versions: 8.6.5 8.6.6 8.6.7 -- to show error message
   GHC versions: 8.6.5
-# Let's examine content of some generated files
-cd demo-project
-bat CHANGELOG.md
-bat README.md
-# Cool badges in README!
-bat stack.yaml
-bat stack-8.6.6.yaml
-less demo-project.cabal
-bat src/DemoProject.hs
-bat benchmark/Main.hs
-# Let's build project!
-cabal build --enable-tests --enable-benchmarks
-cabal bench
-# Thanks for watching the full demo!
 ```
 ## TUI Demo
 
 ```shell
 # Let's scaffold a demo project from the scratch
-summon new project-name with --benchmark without --test
+summon new project-name with --test without --bechmark
 ... TUI Interface ...
   Name: demo-project
   Cabal:
@@ -73,8 +59,8 @@ bat demo-project.cabal
 bat src/DemoProject.hs
 bat benchmark/Main.hs
 # Let's build the project!
-cabal build --enable-tests --enable-benchmarks
-cabal bench
+cabal build --enable-tests
+cabal test
 ```
 
 # Commands for recording and uploading demo:
