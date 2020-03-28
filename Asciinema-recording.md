@@ -66,6 +66,6 @@ cabal bench
 Commands for recording and uploading demo:
 
 ```shell
-asciinema rec -t "Summoner CLI demo" -i 1 demo-cli.cast  # start recording
-asciinema upload demo-cli.cast # upload demo
+asciinema rec -t "Summoner 2.0 CLI demo" -i 1 demo-summoner-cli.cast  # start recording
+asciinema upload demo-summoner-cli.cast # upload demo
 ```
