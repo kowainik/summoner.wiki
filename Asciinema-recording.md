@@ -68,20 +68,9 @@ cabal bench
 ## TUI Demo
 
 ```shell
-# Make sure you're using the latest version (git hash might be different though)
-summon --version
-# You can check the list of all available commands with the --help option
-summon --help | bat
-...
-# You can specify some options through TOML configuration
-# If you don't have a configuration file, Summoner can help with initializing the default config
-summon config --file ~/.summoner-default.toml
-bat ~/.summoner-default.toml
-# Usually you put your default configs under ~/.summoner.toml, but let's use demo config
-bat .summoner-demo.toml
-...
-summon new demo --file ~/.summoner-demo.toml with --benchmark without --test
-... interactive process ...
+# Let's scaffold a demo project from the scratch
+summon new project-name with --benchmark without --test
+... TUI Interface ...
   Name: demo-project
   Cabal:
   Stack:
@@ -100,15 +89,12 @@ summon new demo --file ~/.summoner-demo.toml with --benchmark without --test
   GHC versions: 8.6.5
 # Let's examine content of some generated files
 cd demo-project
-bat CHANGELOG.md
 bat README.md
-# Cool badges in README!
 bat stack.yaml
-bat stack-8.6.6.yaml
-less demo-project.cabal
+bat demo-project.cabal
 bat src/DemoProject.hs
 bat benchmark/Main.hs
-# Let's build project!
+# Let's build the project!
 cabal build --enable-tests --enable-benchmarks
 cabal bench
 ```
