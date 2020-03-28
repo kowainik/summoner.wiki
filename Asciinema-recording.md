@@ -33,7 +33,7 @@ summon new demo-project --no-upload with --test without --benchmark
 
 ```shell
 # Let's scaffold a demo project from the scratch
-summon new project-name with --test without --bechmark
+summon new project-name with --test without --benchmark
 ... TUI Interface ...
   Name: demo-project
   Cabal:
@@ -57,7 +57,7 @@ bat README.md
 bat stack.yaml
 bat demo-project.cabal
 bat src/DemoProject.hs
-bat benchmark/Main.hs
+bat test/Spec.hs
 # Let's build the project!
 cabal build --enable-tests
 cabal test
