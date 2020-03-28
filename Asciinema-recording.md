@@ -10,7 +10,7 @@ Plan for demo session:
 
 ```shell
 # Let's scaffold a demo project from the scratch
-summon new demo-project --no-upload with --test without --benchmark
+summon new demo-project --no-upload with --test without --bench
 ... interactive process ...
   Name: demo-project
   Cabal: <Enter>
@@ -33,7 +33,7 @@ summon new demo-project --no-upload with --test without --benchmark
 
 ```shell
 # Let's scaffold a demo project from the scratch
-summon new project-name with --test without --benchmark
+summon new project-name with --test without --bench
 ... TUI Interface ...
   Name: demo-project
   Cabal:
