@@ -4,35 +4,13 @@ Configuration file to use for demo purposes:
 owner      = "demo"
 fullName   = "Summoner Demo"
 email      = "demo@demo.com"
-
-test = true
-extensions = [ "OverloadedStrings", "TypeApplications" ]
-files =
-    [ { path = ".stylish-haskell.yaml"
-      , url  = "https://raw.githubusercontent.com/kowainik/org/master/.stylish-haskell.yaml"
-      }
-    , { path = "Extra.md"
-      , raw  = "This is an extra file."
-      }
-    ]
 ```
 
 Plan for demo session:
 
 ```shell
-# Make sure you're using the latest version (git hash might be different though)
-summon --version
-# You can check the list of all available commands with the --help option
-summon --help | bat
-...
-# You can specify some options through TOML configuration
-# If you don't have a configuration file, Summoner can help with initializing the default config
-summon config --file ~/.summoner-default.toml
-bat ~/.summoner-default.toml
-# Usually you put your default configs under ~/.summoner.toml, but let's use demo config
-bat .summoner-demo.toml
-...
-summon new demo --file ~/.summoner-demo.toml with --benchmark without --test
+# Let's scaffold a demo project from the scratch
+summon new demo-project with --benchmark without --test
 ... interactive process ...
   Name: demo-project
   Cabal: <Enter>
