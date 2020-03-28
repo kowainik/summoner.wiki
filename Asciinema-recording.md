@@ -1,8 +1,8 @@
 Configuration file to use for demo purposes:
 
 ```toml
-owner      = "chshersh"
-fullName   = "Dmitrii Kovanikov"
+owner      = "demo"
+fullName   = "Summoner Demo"
 email      = "demo@demo.com"
 
 test = true
@@ -10,6 +10,9 @@ extensions = [ "OverloadedStrings", "TypeApplications" ]
 files =
     [ { path = ".stylish-haskell.yaml"
       , url  = "https://raw.githubusercontent.com/kowainik/org/master/.stylish-haskell.yaml"
+      }
+    , { path = "Extra.md"
+      , raw  = "This is an extra file."
       }
     ]
 ```
