@@ -20,12 +20,12 @@ Plan for demo session:
 # Make sure you're using the latest version (git hash might be different though)
 summon --version
 # You can check the list of all available commands with the --help option
-summon --help | less
+summon --help | bat
 ...
 # You can specify some options through TOML configuration
 # If you don't have a configuration file, Summoner can help with initializing the default config
 summon config --file ~/.summoner-default.toml
-less ~/.summoner-default.toml
+bat ~/.summoner-default.toml
 # Usually you put your default configs under ~/.summoner.toml, but let's use demo config
 bat .summoner-demo.toml
 ...
